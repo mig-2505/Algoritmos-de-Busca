@@ -1,51 +1,41 @@
-DESCRIÇÃO BREVE DAS DIFERENÇAS ENTRE LINEAR E BINÁRIA.
-	Buscar é localizar rapidamente um item em um conjunto de dados. 
-	Em vetores desordenados, a abordagem direta é busca linear (verifica elemento a elemento). 
-	Quando os dados estão ordenados, podemos usar busca binária, que “corta” o espaço de busca pela metade a cada passo.
-		Na prática:
-			-> Em um vetor pequeno, a busca linear é simples e suficiente.
-			-> Em coleções grandes e ordenadas, a busca binária é muito mais eficiente.
-		Conceitos-chave:
-			-> Busca Linear: percorre do início ao fim. Complexidade: O(n).
-			-> Busca Binária: requer dados ordenados; compara no meio e descarta metade. Complexidade: O(log n).
+Busca Linear e Busca Binária
 
-COMO COMPILAR E EXECUTAR CADA ARQUIVO.
-	1) Busca Linear (inteiros)
-		Compilar e executar:
-			gcc busca_linear.c -o busca_linear.exe
-			./busca_linear.exe
-	2) Busca Binária (inteiros, vetor ordenado)
-		Compilar e executar:
-			gcc busca_binaria.c -o busca_binaria.exe
-			./busca_binaria.exe
-	3) Busca de CPF (strings) – linear e binária
-		Compilar e executar:
-			gcc cpf_busca.c -o cpf_busca.exe
-			./cpf_busca.exe
+Este projeto foi desenvolvido para estudo da disciplina Data Structures and Algorithms e demonstra a implementação de buscas em vetores de inteiros e strings.
 
-OBSERVAÇÕES SOBRE QUANDO USAR CADA TÉCNICA.
-	1) Busca Linear (inteiros ou strings)
-		Quando usar:
-			• Quando o vetor não está ordenado.
-			• Quando o vetor é pequeno e não compensa ordenar para buscar.
-			• Quando a busca será feita poucas vezes (ordenar toda hora é desperdício).
-			• Quando você precisa verificar todos os elementos de qualquer forma (ex.: procurar todos que batem com um critério).
-	2) Busca Binária (inteiros ou strings)
-		Quando usar:
-			• Quando o vetor já está ordenado ou você pode ordenar antes de fazer muitas buscas.
-			• Ideal quando há muitas buscas repetidas sobre o mesmo conjunto de dados.
-			• Quando o tamanho do vetor é grande e você quer performance.
-	3) Busca Linear vs. Binária para CPFs (strings)
-		Busca Linear com strings:
-			• Serve para vetores de CPFs não ordenados (mantém zeros à esquerda).
-			• Boa para listas pequenas ou buscas pontuais.
-		Busca Binária com strings:
-			• Só funciona se a lista estiver ordenada lexicograficamente.
-			• Excelente para sistemas que já mantêm CPFs em ordem no banco ou arquivo.
+Integrantes: Miguel Vanucci (RM: 563491), Igor Zuvela (RM: 563602), João Vitor (RM: 566541), Giovanna Fernandes (RM: 565434).
 
-Projeto desenvolvido para estudo da disciplina de Data Structures and Algorithms. Feito pelos integrantes: 
-1 - Miguel Vanucci RM: 563491 
-2 - Igor Zuvela RM: 563602 
-3 - Joao Vitor RM: 566541 
-4 - Giovanna Fernandes RM: 565434  
-   
+Buscar significa localizar rapidamente um item em um conjunto de dados. As duas abordagens mais comuns são a busca linear e a busca binária.
+
+A busca linear percorre o vetor do início ao fim, verificando elemento por elemento. É simples, direta e possui complexidade O(n). É indicada quando o vetor é pequeno, não está ordenado, quando a busca será feita poucas vezes ou quando é necessário verificar todos os elementos de qualquer forma.
+
+A busca binária, por sua vez, requer que os dados estejam ordenados. Ela compara o elemento do meio e descarta metade da busca a cada passo, tornando a operação muito mais eficiente em vetores grandes, com complexidade O(log n). É ideal quando há muitas buscas repetidas em conjuntos de dados ordenados e quando se busca maior performance.
+
+Resumo prático: vetores pequenos e não ordenados → busca linear; vetores grandes e ordenados → busca binária.
+
+Para compilar e executar os programas, utilize os seguintes comandos:
+
+Busca Linear (inteiros):
+
+gcc busca_linear.c -o busca_linear.exe
+./busca_linear.exe
+
+
+Busca Binária (inteiros, vetor ordenado):
+
+gcc busca_binaria.c -o busca_binaria.exe
+./busca_binaria.exe
+
+
+Busca de CPF (strings) – Linear e Binária:
+
+gcc cpf_busca.c -o cpf_busca.exe
+./cpf_busca.exe
+
+
+Observações sobre quando usar cada técnica:
+
+Busca Linear (inteiros ou strings): ideal para vetores não ordenados, vetores pequenos ou buscas pontuais, quando não compensa ordenar antes da busca e quando é necessário verificar todos os elementos.
+
+Busca Binária (inteiros ou strings): ideal para vetores ordenados ou que podem ser ordenados antes de muitas buscas, especialmente em conjuntos grandes, garantindo maior performance.
+
+Busca Linear vs. Binária para CPFs (strings): a busca linear funciona bem para listas não ordenadas, mantendo zeros à esquerda, sendo adequada para listas pequenas ou buscas pontuais. A busca binária exige lista ordenada lexicograficamente e é excelente para sistemas que mantêm CPFs em ordem no banco ou arquivo.
